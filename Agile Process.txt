@@ -1,0 +1,46 @@
+Agile Process
+It is a cyclic process of planning, developing, testing and improving software in sprints or iterations
+Agile methodology focuses on team work but not any traditional approach this focus on delivering smaller pieces, working regularly, if any new changes that are been added in the list quickly, frequent communication between the client and the team for new requirements or for the point to point satisfaction of the client.
+
+Agile values :
+Individual and interaction over using process and tools
+working software over complete documentation
+customer collaboration over contract negotiation
+responding to change overflowing the plan
+
+Principles of Agile:
+Customer Satisfaction
+willing to change requirement
+frequent delivery
+self organized teams
+continuous improvement
+simplicity at work
+Technical excellence
+shorter time scale
+collaboration between teams
+measure progress
+face to face interaction
+motivated team
+
+we will be having a product backlog which holds the changes, new features , bugs that need to be checked or made to deliver the final product.
+
+sprint backlog:
+This is a subset of product backlog which holds the list of features, changes that are to be made in this sprint.
+
+
+Agile ceremonies:
+1.Sprint planning:
+A sprint in usual be for a 4 week here the tasks which are in backlog will be selected and will be planned what to develop in this sprint
+
+2.Daily Standups:
+Having a daily call with scrum master leading the call with the developer, testers and all the team  for the project and discussing what has been done yesterday, what is planned today and what is expected for tomorrow. And if any blockings with the help of scrum master it is been cleared.
+
+3.Sprint Review/Demo:
+Giving the working model as a demo to the stakeholders and collect the feedback.
+
+4.Sprint Retrospective:
+Having a meeting with the whole team discuss the process done and improvements needed for next sprint and which part of the sprint went well and which did not go well.
+
+5.Backlog Grooming:
+Checking the backlog list with the client and if any changes needed in the list is been made and the new backlog list is made for the next sprint.
+
